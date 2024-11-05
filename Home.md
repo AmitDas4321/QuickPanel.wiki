@@ -53,7 +53,7 @@ Here’s what our users are saying about QuickPanel:
 If you have any questions or require assistance, please reach out:
 
 - **Email**: [support@quickpanel.in](mailto:support@quickpanel.in)
-- **Facebook**: [Facebook Page](https://www.facebook.com/QuickPanel)
+- **Facebook**: [Facebook Page](https://www.facebook.com/OfficialQuickPanel)
 - **Instagram**: [Instagram Handle](https://www.instagram.com/officialquickpanel)
 
 ## Follow Us
