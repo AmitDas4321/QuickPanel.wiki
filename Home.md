@@ -1,4 +1,4 @@
-# QuickPanel
+![QuickPanel Logo](https://www.quickpanel.in/uploads/main/8a3feaaf1fdf0c218db5572eacfeb684.png)
 
 ## Overview
 
